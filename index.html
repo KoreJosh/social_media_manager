@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Korede Joshua | Social Media Manager, SEO Content Writer & Email Marketing Specialist — Lagos</title>
+<meta name="description" content="Korede Joshua — Lagos-based Social Media Manager, SEO Content Writer, Video Editor and Email Marketing Specialist. Short-form video, Reels, TikTok ads, SEO blogs and Klaviyo campaigns that grow brands and generate revenue.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --black:   #0A0A0A;
+  --dark:    #111111;
+  --mid:     #1C1C1C;
+  --white:   #FFFFFF;
+  --off:     #F5F4F0;
+  --border:  #E8E6E0;
+  --grey:    #6B7280;
+  --light:   #9CA3AF;
+  --orange:  #FF6200;
+  --orange2: #FF8235;
+  --orangeT: rgba(255,98,0,0.08);
+}
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; -webkit-font-smoothing:antialiased; }
+body { font-family:'Plus Jakarta Sans',sans-serif; background:var(--white); color:var(--black); overflow-x:hidden; }
+
+/* NAV */
+nav { position:fixed; top:0; left:0; right:0; z-index:200; height:64px; padding:0 60px; display:flex; align-items:center; justify-content:space-between; background:rgba(255,255,255,0.97); border-bottom:1px solid var(--border); backdrop-filter:blur(16px); }
+.logo { font-family:'Syne',sans-serif; font-size:1.2rem; font-weight:800; color:var(--black); text-decoration:none; }
+.logo em { color:var(--orange); font-style:normal; }
+.nav-links { display:flex; align-items:center; gap:24px; list-style:none; }
+.nav-links a { font-size:0.78rem; font-weight:600; color:var(--grey); text-decoration:none; transition:color .25s; }
+.nav-links a:hover { color:var(--black); }
+.nav-cta { background:var(--orange) !important; color:white !important; padding:9px 20px; border-radius:6px; font-weight:700 !important; }
+.nav-cta:hover { background:var(--orange2) !important; }
+.hamburger { display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; }
+.hamburger span { width:22px; height:2px; background:var(--black); border-radius:2px; }
+.nav-mob { position:fixed; top:64px; left:0; right:0; background:white; border-bottom:1px solid var(--border); padding:24px 60px; z-index:199; transform:translateY(-110%); transition:transform .35s ease; }
+.nav-mob.open { transform:translateY(0); }
+
+/* HERO */
+#hero { min-height:100vh; background:var(--black); display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:60px; padding:120px 60px 80px; position:relative; overflow:hidden; }
+#hero::before { content:''; position:absolute; inset:0; background: radial-gradient(ellipse 55% 55% at 85% 45%, rgba(255,98,0,0.14) 0%, transparent 65%), radial-gradient(ellipse 30% 30% at 15% 80%, rgba(255,98,0,0.06) 0%, transparent 60%); pointer-events:none; }
+.hero-left { position:relative; z-index:2; }
+.hero-kicker { display:inline-flex; align-items:center; gap:10px; font-size:0.68rem; font-weight:800; letter-spacing:2.5px; text-transform:uppercase; color:var(--orange); margin-bottom:22px; opacity:0; animation:up .6s ease .15s forwards; }
+.hero-kicker::before { content:''; width:22px; height:2px; background:var(--orange); }
+.kdot { width:6px; height:6px; border-radius:50%; background:var(--orange); animation:blink 1.8s infinite; }
+.hero-h1 { font-family:'Syne',sans-serif; font-size:clamp(2.8rem,5.5vw,5rem); font-weight:800; line-height:1.05; letter-spacing:-1.5px; color:var(--white); opacity:0; animation:up .65s ease .3s forwards; }
+.hero-h1 .a1 { color:var(--orange); }
+.hero-h1 .a2 { -webkit-text-stroke:1.5px rgba(255,255,255,0.45); color:transparent; }
+.hero-sub { font-size:1rem; color:rgba(255,255,255,0.5); line-height:1.85; margin-top:20px; max-width:480px; opacity:0; animation:up .65s ease .45s forwards; }
+.hero-sub strong { color:rgba(255,255,255,0.85); font-weight:600; }
+.hero-ctas { display:flex; gap:12px; margin-top:34px; flex-wrap:wrap; opacity:0; animation:up .65s ease .6s forwards; }
+.btn-p { background:var(--orange); color:white; padding:14px 30px; border-radius:6px; font-size:0.86rem; font-weight:700; text-decoration:none; transition:all .25s; }
+.btn-p:hover { background:var(--orange2); transform:translateY(-2px); box-shadow:0 12px 28px rgba(255,98,0,.35); }
+.btn-g { background:rgba(255,255,255,0.06); color:rgba(255,255,255,0.7); border:1px solid rgba(255,255,255,0.14); padding:14px 26px; border-radius:6px; font-size:0.86rem; font-weight:600; text-decoration:none; transition:all .25s; }
+.btn-g:hover { background:rgba(255,255,255,0.11); color:white; }
+.hero-stats { display:flex; gap:36px; margin-top:48px; flex-wrap:wrap; border-top:1px solid rgba(255,255,255,0.08); padding-top:32px; opacity:0; animation:up .65s ease .8s forwards; }
+.hs-n { font-family:'Syne',sans-serif; font-size:2.2rem; font-weight:800; color:white; line-height:1; }
+.hs-n sup { font-size:1rem; color:var(--orange); }
+.hs-l { font-size:0.67rem; font-weight:600; color:rgba(255,255,255,0.33); margin-top:5px; letter-spacing:.5px; text-transform:uppercase; }
+.hero-right { position:relative; z-index:2; display:flex; justify-content:center; opacity:0; animation:fadeIn .9s ease .5s forwards; }
+.pcard { background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); border-radius:20px; padding:28px; width:300px; backdrop-filter:blur(24px); position:relative; }
+.pcard::before { content:''; position:absolute; inset:-1px; border-radius:20px; background:linear-gradient(135deg, rgba(255,98,0,0.35), transparent 55%, rgba(255,98,0,0.08)); z-index:-1; }
+.pimg { width:96px; height:96px; border-radius:50%; margin:0 auto 12px; border:3px solid var(--orange); overflow:hidden; background:var(--mid); display:flex; align-items:center; justify-content:center; }
+.pimg img { width:100%; height:100%; object-fit:cover; object-position:top; }
+.pini { font-family:'Syne',sans-serif; font-size:1.8rem; font-weight:800; color:white; }
+.pname { font-family:'Syne',sans-serif; font-size:1.1rem; font-weight:800; color:white; text-align:center; }
+.prole { font-size:0.72rem; color:var(--orange2); text-align:center; margin-top:4px; font-weight:600; }
+.ploc { font-size:0.68rem; color:rgba(255,255,255,0.38); text-align:center; margin-top:5px; }
+.pbadges { display:flex; justify-content:center; gap:5px; margin-top:12px; flex-wrap:wrap; }
+.pb { padding:4px 10px; border-radius:50px; font-size:0.62rem; font-weight:700; }
+.pb1 { background:rgba(255,98,0,0.18); color:var(--orange2); border:1px solid rgba(255,98,0,0.25); }
+.pb2 { background:rgba(255,255,255,0.06); color:rgba(255,255,255,0.6); border:1px solid rgba(255,255,255,0.1); }
+.plat-row { margin-top:16px; border-top:1px solid rgba(255,255,255,0.07); padding-top:13px; }
+.plat-l { font-size:0.58rem; letter-spacing:2px; text-transform:uppercase; color:rgba(255,255,255,0.28); text-align:center; margin-bottom:9px; }
+.plat-icons { display:flex; justify-content:center; gap:7px; }
+.pi { width:32px; height:32px; border-radius:7px; display:flex; align-items:center; justify-content:center; font-size:0.58rem; font-weight:800; transition:transform .2s; }
+.pi:hover { transform:scale(1.15); }
+.pi-ig { background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366); color:white; }
+.pi-fb { background:#1877F2; color:white; }
+.pi-tw { background:#1DA1F2; color:white; }
+.pi-tt { background:#000; border:1px solid rgba(255,255,255,0.12); color:white; }
+.pi-li { background:#0A66C2; color:white; }
+
+/* TICKER */
+.ticker-bar { background:var(--orange); overflow:hidden; padding:11px 0; white-space:nowrap; }
+.ticker-track { display:inline-block; animation:ticker 34s linear infinite; }
+.ticker-item { display:inline-block; font-size:0.68rem; font-weight:800; letter-spacing:2px; text-transform:uppercase; color:white; margin-right:52px; }
+.ticker-item::before { content:'◆  '; }
+
+/* SHARED */
+section { padding:88px 60px; }
+.eyebrow { font-size:0.66rem; font-weight:800; letter-spacing:3px; text-transform:uppercase; color:var(--orange); margin-bottom:12px; display:flex; align-items:center; gap:10px; }
+.eyebrow::before { content:''; width:20px; height:2px; background:var(--orange); }
+.h2 { font-family:'Syne',sans-serif; font-size:clamp(1.9rem,3.2vw,2.7rem); font-weight:800; letter-spacing:-1px; line-height:1.1; color:var(--black); }
+.h2 em { font-style:normal; color:var(--orange); }
+.lead { font-size:0.96rem; color:var(--grey); line-height:1.85; max-width:520px; margin-top:12px; }
+.dark-section .h2 { color:white; }
+.dark-section .lead { color:rgba(255,255,255,0.42); }
+.dark-section .eyebrow { color:var(--orange); }
+
+/* ABOUT */
+#about { background:var(--off); }
+.about-grid { display:grid; grid-template-columns:1.3fr 1fr; gap:70px; align-items:start; margin-top:50px; }
+.about-copy { font-size:0.96rem; line-height:1.9; color:var(--grey); }
+.about-copy p+p { margin-top:14px; }
+.about-copy strong { color:var(--black); font-weight:700; }
+.about-pull { background:white; border-left:4px solid var(--orange); padding:18px 22px; margin-top:20px; border-radius:0 10px 10px 0; font-style:italic; color:var(--black); font-size:0.96rem; line-height:1.7; box-shadow:0 4px 16px rgba(0,0,0,0.05); }
+.vcards { display:flex; flex-direction:column; gap:12px; }
+.vc { background:white; border:1px solid var(--border); border-radius:12px; padding:18px 20px; display:flex; gap:14px; align-items:flex-start; transition:all .3s; }
+.vc:hover { border-color:var(--orange); transform:translateY(-3px); box-shadow:0 8px 22px rgba(255,98,0,0.09); }
+.vc-ico { width:42px; height:42px; border-radius:9px; background:var(--orangeT); display:flex; align-items:center; justify-content:center; font-size:1.1rem; flex-shrink:0; }
+.vc-t { font-size:0.86rem; font-weight:700; color:var(--black); }
+.vc-d { font-size:0.77rem; color:var(--grey); margin-top:3px; line-height:1.55; }
+
+/* SERVICES */
+#services { background:white; }
+.services-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--border); border:1px solid var(--border); margin-top:48px; }
+.sv { background:white; padding:30px 26px; position:relative; transition:background .25s; }
+.sv::after { content:''; position:absolute; bottom:0; left:26px; width:0; height:2px; background:var(--orange); transition:width .35s; }
+.sv:hover { background:var(--off); }
+.sv:hover::after { width:calc(100% - 52px); }
+.sv-num { font-family:'Syne',sans-serif; font-size:0.66rem; font-weight:800; color:var(--orange); letter-spacing:2px; margin-bottom:12px; }
+.sv-icon { font-size:1.6rem; margin-bottom:10px; display:block; }
+.sv-title { font-size:0.97rem; font-weight:700; color:var(--black); margin-bottom:9px; }
+.sv-desc { font-size:0.82rem; color:var(--grey); line-height:1.75; }
+.sv-tags { display:flex; flex-wrap:wrap; gap:5px; margin-top:12px; }
+.stag { font-size:0.64rem; font-weight:700; padding:3px 10px; border-radius:50px; background:var(--off); color:var(--grey); }
+.stag.hot { background:var(--orangeT); color:var(--orange); }
+
+/* RESULTS */
+#results { background:var(--black); }
+.results-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.06); margin-top:48px; }
+.rc { background:var(--black); padding:34px 26px; border-bottom:3px solid transparent; transition:all .3s; }
+.rc:hover { border-bottom-color:var(--orange); background:#141414; }
+.rc-num { font-family:'Syne',sans-serif; font-size:2.9rem; font-weight:800; color:white; line-height:1; }
+.rc-num span { color:var(--orange); }
+.rc-lbl { font-size:0.75rem; color:rgba(255,255,255,0.38); margin-top:9px; line-height:1.6; }
+
+/* CONTENT WRITING PORTFOLIO */
+#content-portfolio { background:var(--off); }
+.cp-intro { margin-bottom:48px; }
+.content-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.cw-card { background:white; border:1px solid var(--border); border-radius:12px; overflow:hidden; transition:all .3s; }
+.cw-card:hover { border-color:var(--orange); box-shadow:0 16px 40px rgba(0,0,0,0.09); transform:translateY(-4px); }
+.cw-header { padding:20px 24px 0; }
+.cw-meta { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:12px; }
+.cw-type { font-size:0.64rem; font-weight:800; letter-spacing:1.5px; text-transform:uppercase; padding:4px 12px; border-radius:50px; }
+.type-seo { background:var(--orangeT); color:var(--orange); }
+.type-email { background:rgba(16,185,129,0.1); color:#059669; }
+.type-copy { background:rgba(59,130,246,0.1); color:#2563EB; }
+.cw-readtime { font-size:0.68rem; color:var(--light); }
+.cw-words { font-size:0.68rem; color:var(--light); }
+.cw-title { font-family:'Syne',sans-serif; font-size:1.05rem; font-weight:800; color:var(--black); line-height:1.3; margin-bottom:8px; }
+.cw-excerpt { font-size:0.82rem; color:var(--grey); line-height:1.75; padding:0 24px; }
+.cw-keywords { display:flex; flex-wrap:wrap; gap:5px; padding:14px 24px 0; }
+.kw { font-size:0.62rem; font-weight:600; padding:3px 9px; border-radius:4px; background:#f0f0f0; color:var(--grey); }
+.cw-footer { padding:14px 24px 18px; display:flex; align-items:center; justify-content:space-between; border-top:1px solid var(--border); margin-top:14px; }
+.cw-skill { font-size:0.68rem; color:var(--light); }
+.cw-btn { font-size:0.72rem; font-weight:700; color:var(--orange); text-decoration:none; display:flex; align-items:center; gap:4px; transition:gap .2s; }
+.cw-btn:hover { gap:8px; }
+
+/* Full content expandable */
+.cw-full { display:none; padding:0 24px 20px; }
+.cw-full.open { display:block; }
+.cw-full-inner { background:var(--off); border-radius:8px; padding:20px; font-size:0.82rem; color:var(--grey); line-height:1.85; margin-top:10px; }
+.cw-full-inner h3 { font-size:0.9rem; font-weight:700; color:var(--black); margin:14px 0 6px; }
+.cw-full-inner h4 { font-size:0.82rem; font-weight:700; color:var(--black); margin:10px 0 4px; }
+.cw-full-inner p { margin-bottom:10px; }
+.cw-full-inner ul { padding-left:18px; margin-bottom:10px; }
+.cw-full-inner ul li { margin-bottom:5px; }
+.cw-full-inner .email-block { background:white; border:1px solid var(--border); border-radius:8px; padding:16px; margin:10px 0; }
+.cw-full-inner .email-label { font-size:0.65rem; font-weight:800; letter-spacing:1.5px; text-transform:uppercase; color:var(--orange); margin-bottom:8px; }
+.toggle-btn { background:none; border:1px solid var(--border); border-radius:6px; padding:6px 14px; font-size:0.72rem; font-weight:700; color:var(--grey); cursor:pointer; transition:all .25s; font-family:inherit; }
+.toggle-btn:hover { border-color:var(--orange); color:var(--orange); }
+
+/* wide card for 5th sample */
+.cw-card.wide { grid-column:1 / -1; }
+
+/* CASE STUDIES */
+#cases { background:white; }
+.cases-grid { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin-top:48px; }
+.case { background:var(--off); border:1px solid var(--border); border-radius:12px; overflow:hidden; transition:all .3s; }
+.case:hover { border-color:var(--orange); box-shadow:0 16px 40px rgba(0,0,0,0.09); transform:translateY(-4px); }
+.case-img-wrap { height:210px; overflow:hidden; }
+.case-img-wrap img { width:100%; height:100%; object-fit:cover; object-position:top; display:block; transition:transform .5s; }
+.case-img-wrap.contain img { object-fit:contain; padding:24px; background:#f5f4f0; }
+.case:hover .case-img-wrap img { transform:scale(1.04); }
+.case-body { padding:22px 24px; }
+.case-cat { font-size:0.63rem; font-weight:800; letter-spacing:2px; text-transform:uppercase; color:var(--orange); margin-bottom:7px; }
+.case-title { font-size:1rem; font-weight:700; color:var(--black); line-height:1.3; }
+.case-desc { font-size:0.81rem; color:var(--grey); line-height:1.75; margin-top:9px; }
+.case-pills { display:flex; gap:6px; flex-wrap:wrap; margin-top:12px; }
+.pill { font-size:0.65rem; font-weight:700; padding:3px 11px; border-radius:50px; background:var(--orangeT); color:var(--orange); }
+
+/* CANVA PORTFOLIO */
+#designs { background:var(--off); }
+.designs-header { display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:16px; }
+.live-badge { display:inline-flex; align-items:center; gap:7px; font-size:0.68rem; font-weight:700; background:var(--orangeT); color:var(--orange); border:1px solid rgba(255,98,0,0.2); padding:6px 14px; border-radius:50px; }
+.live-dot { width:6px; height:6px; border-radius:50%; background:var(--orange); animation:pulse 2s infinite; }
+.design-grid { display:grid; grid-template-columns:repeat(5,1fr); gap:12px; margin-top:32px; }
+.dcard { border-radius:10px; overflow:hidden; border:1px solid var(--border); background:white; transition:all .3s; position:relative; display:flex; flex-direction:column; }
+.dcard:hover { border-color:var(--orange); transform:translateY(-4px); box-shadow:0 14px 28px rgba(0,0,0,0.1); }
+.dcard-img { height:180px; overflow:hidden; background:#eeecea; }
+.dcard-img img { width:100%; height:100%; object-fit:cover; object-position:top center; transition:transform .5s; display:block; }
+.dcard:hover .dcard-img img { transform:scale(1.07); }
+.dcard-foot { padding:10px 12px; background:white; }
+.dcard-name { font-size:0.72rem; font-weight:700; color:var(--black); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.dcard-type { font-size:0.61rem; color:var(--light); margin-top:2px; }
+.dcard-note { font-size:0.7rem; color:var(--light); text-align:center; margin-top:20px; font-style:italic; }
+
+/* EMAIL MARKETING */
+#email-marketing { background:var(--black); }
+.em-grid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:16px; margin-top:48px; }
+.em-card { background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); border-radius:12px; padding:26px 22px; transition:all .3s; }
+.em-card:hover { border-color:rgba(255,98,0,0.4); background:rgba(255,98,0,0.04); transform:translateY(-4px); }
+.em-icon { font-size:1.8rem; margin-bottom:12px; display:block; }
+.em-title { font-size:0.96rem; font-weight:700; color:white; margin-bottom:8px; }
+.em-desc { font-size:0.8rem; color:rgba(255,255,255,0.42); line-height:1.7; }
+.em-tags { display:flex; flex-wrap:wrap; gap:5px; margin-top:12px; }
+.em-tag { font-size:0.62rem; font-weight:700; padding:3px 10px; border-radius:50px; background:rgba(255,98,0,0.12); color:var(--orange2); }
+
+/* TOOLS */
+#tools { background:white; }
+.tools-wrap { display:grid; grid-template-columns:repeat(auto-fill,minmax(110px,1fr)); gap:10px; margin-top:44px; }
+.tool { background:var(--off); border:1px solid var(--border); border-radius:10px; padding:14px 10px; text-align:center; transition:all .25s; }
+.tool:hover { border-color:var(--orange); transform:translateY(-3px); }
+.tool-ico { font-size:1.4rem; display:block; margin-bottom:6px; }
+.tool-nm { font-size:0.68rem; font-weight:700; color:var(--black); }
+
+/* TESTIMONIALS */
+#testimonials { background:var(--off); }
+.tgrid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:48px; }
+.tc { background:white; border:1px solid var(--border); border-radius:12px; padding:26px; transition:all .3s; }
+.tc:hover { border-color:var(--orange); box-shadow:0 12px 28px rgba(0,0,0,0.06); }
+.tc-q { font-family:'Syne',sans-serif; font-size:2.4rem; color:var(--orange); line-height:1; margin-bottom:10px; }
+.tc-text { font-size:0.84rem; color:var(--grey); line-height:1.85; font-style:italic; }
+.tc-author { margin-top:18px; display:flex; align-items:center; gap:10px; }
+.ta { width:36px; height:36px; border-radius:50%; background:var(--black); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:0.78rem; color:white; flex-shrink:0; }
+.ta-name { font-size:0.82rem; font-weight:700; color:var(--black); }
+.ta-role { font-size:0.66rem; color:var(--light); margin-top:2px; }
+
+/* CONTACT */
+#contact { background:var(--black); }
+.contact-wrap { display:grid; grid-template-columns:1.3fr 1fr; gap:60px; margin-top:48px; align-items:start; }
+.form { display:flex; flex-direction:column; gap:13px; }
+.row2 { display:grid; grid-template-columns:1fr 1fr; gap:13px; }
+.fg { display:flex; flex-direction:column; gap:5px; }
+.fg label { font-size:0.66rem; font-weight:700; color:rgba(255,255,255,0.35); letter-spacing:.5px; text-transform:uppercase; }
+.fg input, .fg textarea, .fg select { background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); border-radius:7px; padding:12px 14px; color:white; font-family:inherit; font-size:0.86rem; transition:border-color .25s; width:100%; }
+.fg input:focus, .fg textarea:focus, .fg select:focus { outline:none; border-color:var(--orange); }
+.fg textarea { min-height:108px; resize:vertical; }
+.fg select option { background:#111; }
+.send { background:var(--orange); color:white; border:none; padding:14px 32px; border-radius:7px; font-family:inherit; font-size:0.87rem; font-weight:700; cursor:pointer; transition:all .25s; width:fit-content; }
+.send:hover { background:var(--orange2); transform:translateY(-2px); box-shadow:0 10px 26px rgba(255,98,0,0.3); }
+.cinfo { display:flex; flex-direction:column; gap:13px; }
+.ci { display:flex; align-items:center; gap:13px; padding:15px 17px; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); border-radius:10px; }
+.ci-ico { width:38px; height:38px; border-radius:8px; background:rgba(255,98,0,0.14); color:var(--orange); display:flex; align-items:center; justify-content:center; font-size:1rem; flex-shrink:0; }
+.ci-l { font-size:0.63rem; color:rgba(255,255,255,0.35); text-transform:uppercase; letter-spacing:.5px; margin-bottom:2px; }
+.ci-v { font-size:0.84rem; color:white; font-weight:500; }
+.slinks { display:flex; gap:8px; margin-top:4px; }
+.sl { font-size:0.7rem; font-weight:700; text-decoration:none; padding:7px 14px; border-radius:6px; border:1px solid rgba(255,255,255,0.12); color:rgba(255,255,255,0.6); transition:all .25s; }
+.sl:hover { border-color:var(--orange); color:var(--orange); }
+.avail-note { margin-top:12px; padding:16px; background:rgba(255,98,0,0.07); border:1px solid rgba(255,98,0,0.18); border-radius:10px; font-size:0.77rem; color:rgba(255,255,255,0.5); line-height:1.7; }
+.avail-note strong { color:var(--orange); }
+
+/* FOOTER */
+footer { background:#060606; border-top:1px solid rgba(255,255,255,0.05); padding:22px 60px; display:flex; justify-content:space-between; align-items:center; font-size:0.7rem; color:rgba(255,255,255,0.22); flex-wrap:wrap; gap:10px; }
+.flogo { font-family:'Syne',sans-serif; font-size:1rem; font-weight:800; color:white; }
+.flogo em { color:var(--orange); font-style:normal; }
+
+/* ANIMATIONS */
+@keyframes up    { from{opacity:0;transform:translateY(22px)} to{opacity:1;transform:translateY(0)} }
+@keyframes fadeIn{ from{opacity:0} to{opacity:1} }
+@keyframes ticker{ from{transform:translateX(0)} to{transform:translateX(-50%)} }
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:.3} }
+@keyframes pulse { 0%,100%{box-shadow:0 0 0 0 rgba(255,98,0,.4)} 70%{box-shadow:0 0 0 6px rgba(255,98,0,0)} }
+.reveal { opacity:0; transform:translateY(26px); transition:opacity .7s ease, transform .7s ease; }
+.reveal.visible { opacity:1; transform:translateY(0); }
+.d1{transition-delay:.08s} .d2{transition-delay:.16s} .d3{transition-delay:.24s} .d4{transition-delay:.32s}
+
+/* RESPONSIVE */
+@media(max-width:1100px){
+  nav { padding:0 24px; }
+  .hamburger { display:flex; }
+  .nav-mob { padding:24px; }
+  .nav-desktop { display:none; }
+  .nav-links { flex-direction:column; gap:16px; }
+  #hero { grid-template-columns:1fr; padding:100px 24px 60px; gap:36px; }
+  .hero-right { order:-1; }
+  section { padding:64px 24px; }
+  .about-grid, .cases-grid, .contact-wrap { grid-template-columns:1fr; gap:28px; }
+  .services-grid { grid-template-columns:1fr 1fr; }
+  .results-grid { grid-template-columns:1fr 1fr; }
+  .content-grid { grid-template-columns:1fr; }
+  .cw-card.wide { grid-column:auto; }
+  .em-grid { grid-template-columns:1fr; }
+  .tgrid { grid-template-columns:1fr; }
+  .design-grid { grid-template-columns:repeat(3,1fr); }
+  footer { padding:18px 24px; flex-direction:column; text-align:center; }
+}
+@media(max-width:640px){
+  .services-grid, .results-grid { grid-template-columns:1fr; }
+  .design-grid { grid-template-columns:1fr 1fr; }
+  .row2 { grid-template-columns:1fr; }
+  .hero-stats { gap:20px; }
+  .hs-n { font-size:1.9rem; }
+}
+
+/* ── LIGHTBOX ─────────────────────────────── */
+.lightbox {
+  display:none; position:fixed; inset:0; z-index:1000;
+  background:rgba(0,0,0,0.92); align-items:center; justify-content:center;
+  flex-direction:column; padding:20px;
+  animation:fadeIn .25s ease;
+}
+.lightbox.active { display:flex; }
+.lightbox img {
+  max-width:90vw; max-height:82vh;
+  object-fit:contain; border-radius:8px;
+  box-shadow:0 30px 80px rgba(0,0,0,0.6);
+  animation:zoomIn .3s ease;
+}
+.lightbox-caption {
+  color:white; font-size:0.88rem; font-weight:600;
+  margin-top:16px; letter-spacing:0.5px;
+}
+.lightbox-close {
+  position:fixed; top:20px; right:24px;
+  color:white; font-size:1.8rem; cursor:pointer;
+  background:rgba(255,98,0,0.8); width:40px; height:40px;
+  border-radius:50%; display:flex; align-items:center; justify-content:center;
+  font-weight:700; line-height:1; transition:background .2s;
+  border:none; font-family:inherit;
+}
+.lightbox-close:hover { background:var(--orange); }
+@keyframes zoomIn { from{transform:scale(0.85);opacity:0} to{transform:scale(1);opacity:1} }
+
+/* ── DESIGN CARD DYNAMIC ─────────────────── */
+.dcard { cursor:pointer; }
+.dcard-overlay-btn {
+  position:absolute; top:50%; left:50%;
+  transform:translate(-50%,-50%) scale(0.7);
+  background:var(--orange); color:white;
+  padding:10px 20px; border-radius:6px;
+  font-size:0.8rem; font-weight:700;
+  opacity:0; transition:all .25s;
+  pointer-events:none; white-space:nowrap;
+  z-index:3;
+}
+.dcard:hover .dcard-overlay-btn {
+  opacity:1; transform:translate(-50%,-50%) scale(1);
+}
+.dcard-ph {
+  width:100%; height:100%; min-height:160px;
+  background:linear-gradient(135deg,#1a1a1a,#2a2a2a);
+  display:flex; align-items:center; justify-content:center;
+  padding:20px; text-align:center;
+}
+.dcard-ph span {
+  font-size:0.78rem; font-weight:700;
+  color:rgba(255,255,255,0.5); font-family:'Syne',sans-serif;
+}
+
+/* ── ANIMATED COUNTERS ──────────────────── */
+.rc-num { transition:color .3s; }
+.rc:hover .rc-num { color:var(--orange2) !important; }
+
+/* ── HERO TYPING CURSOR ─────────────────── */
+.cursor-blink {
+  display:inline-block; width:3px; height:1em;
+  background:var(--orange); margin-left:4px;
+  vertical-align:middle;
+  animation:cursor-blink .8s step-end infinite;
+}
+@keyframes cursor-blink { 0%,100%{opacity:1} 50%{opacity:0} }
+
+/* ── FLOATING SHAPES (hero bg) ──────────── */
+.shape {
+  position:absolute; border-radius:50%;
+  pointer-events:none; opacity:0.06;
+}
+.shape1 { width:320px; height:320px; background:var(--orange); top:10%; right:5%; animation:float1 9s ease-in-out infinite; }
+.shape2 { width:180px; height:180px; background:white; bottom:15%; left:8%; animation:float2 11s ease-in-out infinite; }
+.shape3 { width:100px; height:100px; background:var(--orange); top:55%; right:30%; animation:float1 7s ease-in-out infinite reverse; }
+@keyframes float1 { 0%,100%{transform:translateY(0) rotate(0deg)} 50%{transform:translateY(-24px) rotate(12deg)} }
+@keyframes float2 { 0%,100%{transform:translateY(0) rotate(0deg)} 50%{transform:translateY(18px) rotate(-8deg)} }
+
+/* ── CASE STUDY img click ────────────────── */
+.case-img-wrap { cursor:pointer; }
+.case-img-wrap:hover img { transform:scale(1.06); }
+
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="logo">KoreJosh<em>.</em></a>
+  <button class="hamburger" id="ham"><span></span><span></span><span></span></button>
+  <div class="nav-mob" id="mob">
+    <ul class="nav-links">
+      <li><a href="#about" onclick="closeMob()">About</a></li>
+      <li><a href="#services" onclick="closeMob()">Services</a></li>
+      <li><a href="#content-portfolio" onclick="closeMob()">Content Writing</a></li>
+      <!-- <li><a href="#video-portfolio" onclick="closeMob()">Video Editing</a></li> -->
+      <li><a href="#email-marketing" onclick="closeMob()">Email Marketing</a></li>
+      <li><a href="#cases" onclick="closeMob()">Case Studies</a></li>
+      <li><a href="#designs" onclick="closeMob()">Designs</a></li>
+      <li><a href="#contact" class="nav-cta" onclick="closeMob()">Hire Me</a></li>
+    </ul>
+  </div>
+  <ul class="nav-links nav-desktop">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#content-portfolio">Content Writing</a></li>
+    <!-- <li><a href="#video-portfolio">Video Editing</a></li> -->
+    <li><a href="#email-marketing">Email Marketing</a></li>
+    <li><a href="#cases">Case Studies</a></li>
+    <li><a href="#designs">Designs</a></li>
+    <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="shape shape1"></div>
+  <div class="shape shape2"></div>
+  <div class="shape shape3"></div>
+  <div class="hero-left">
+    <div class="hero-kicker"><span class="kdot"></span>Open to New Opportunities · Lagos, Nigeria</div>
+    <h1 class="hero-h1">I Create Content<br>That <span class="a1">Ranks,</span><br><span class="a2">Converts</span><br>&amp; Goes Viral.</h1>
+    <p class="hero-sub">
+      <strong>SEO Writer · Video Editor · Email Marketer · Social Media Strategist.</strong> I write content that ranks, edit videos that stop scrolls, and build email campaigns that convert — turning brands into digital authorities that dominate every platform they touch.
+    </p>
+    <div class="hero-ctas">
+      <a href="#content-portfolio" class="btn-p">Read Writing Samples →</a>
+      <a href="#contact" class="btn-g">Get in Touch</a>
+    </div>
+    <div class="hero-stats">
+      <div><div class="hs-n" data-target="5" data-suffix="+">5<sup>+</sup></div><div class="hs-l">Years Experience</div></div>
+      <div><div class="hs-n" data-target="312" data-suffix="%">312<sup>%</sup></div><div class="hs-l">Avg. Brand Growth</div></div>
+      <div><div class="hs-n" data-target="3" data-suffix="M+">3M<sup>+</sup></div><div class="hs-l">Organic Reach</div></div>
+      <div><div class="hs-n" data-target="4.2" data-suffix="x">4.2<sup>x</sup></div><div class="hs-l">Avg. ROAS</div></div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div style="position:relative;">
+      <div class="pcard">
+        <div class="pimg">
+          <img src="./assets/profile.webp" alt="Korede Joshua"
+               onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=pini>KJ</div>';">
+        </div>
+        <div class="pname">Korede Joshua</div>
+        <div class="prole">SEO Writer · Video Editor · Email Marketer · Social Media Manager</div>
+        <div class="ploc">📍 Lagos, Nigeria · Remote-Ready</div>
+        <div class="pbadges">
+          <span class="pb pb1">Video Editing</span>
+          <span class="pb pb1">SEO Writing</span>
+          <span class="pb pb2">Email Marketing</span>
+          <span class="pb pb2">Reels &amp; TikTok</span>
+        </div>
+        <div class="plat-row">
+          <div class="plat-l">Platforms I Manage</div>
+          <div class="plat-icons">
+            <div class="pi pi-ig">IG</div>
+            <div class="pi pi-fb">FB</div>
+            <div class="pi pi-tw">X</div>
+            <div class="pi pi-tt">TT</div>
+            <div class="pi pi-li">IN</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker-bar">
+  <div class="ticker-track">
+    <span class="ticker-item">Short-Form Video Editing</span>
+    <span class="ticker-item">Instagram Reels &amp; TikTok Ads</span>
+    <span class="ticker-item">SEO Blog Writing</span>
+    <span class="ticker-item">Email Marketing Copy</span>
+    <span class="ticker-item">WordPress Publishing</span>
+    <span class="ticker-item">Klaviyo Automations</span>
+    <span class="ticker-item">Content Strategy</span>
+    <span class="ticker-item">Copywriting &amp; Campaign Copy</span>
+    <span class="ticker-item">Social Media Management</span>
+    <span class="ticker-item">Paid Social Advertising</span>
+    <span class="ticker-item">Short-Form Video Editing</span>
+    <span class="ticker-item">Instagram Reels &amp; TikTok Ads</span>
+    <span class="ticker-item">SEO Blog Writing</span>
+    <span class="ticker-item">Email Marketing Copy</span>
+    <span class="ticker-item">WordPress Publishing</span>
+    <span class="ticker-item">Klaviyo Automations</span>
+    <span class="ticker-item">Content Strategy</span>
+    <span class="ticker-item">Copywriting &amp; Campaign Copy</span>
+    <span class="ticker-item">Social Media Management</span>
+    <span class="ticker-item">Paid Social Advertising</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="eyebrow">About Me</div>
+  <h2 class="h2">The Writer &amp; Strategist<br><em>Behind the Results</em></h2>
+  <div class="about-grid">
+    <div class="reveal">
+      <div class="about-copy">
+        <p>I'm <strong>Korede Joshua</strong> — a digital marketing professional who covers the full content spectrum: <strong>SEO writing that ranks, video content that stops scrolls, and email campaigns that convert</strong>. I don't just manage one channel — I build the complete content engine that grows brands across every platform.</p>
+        <p>With <strong>5+ years</strong> in digital marketing and a sharp eye for short-form storytelling, I produce Instagram Reels, TikTok videos, and social media ads that capture attention in the first 2 seconds and drive real action. Through my agency <strong>Algorhythm</strong>, I've delivered video content, SEO blogs, and email campaigns for 20+ brands across real estate, fragrance, logistics, and professional services.</p>
+        <p>I'm proficient in <strong>CapCut, WordPress, Klaviyo, Claude AI &amp; ChatGPT</strong> — and every word I write and every video I edit is crafted with a single purpose: to grow your brand and win you clients.</p>
+      </div>
+      <div class="about-pull">"In 2026, the brands that win are the ones that show up with great copy, great video, and great strategy — all at once. That's exactly what I deliver."</div>
+    </div>
+    <div class="vcards reveal d2">
+      <div class="vc"><div class="vc-ico">✍️</div><div><div class="vc-t">Human-Written, AI-Assisted Research</div><div class="vc-d">I use Claude AI &amp; ChatGPT for SEO research and planning — every word of final copy is written by me.</div></div></div>
+      <div class="vc"><div class="vc-ico">🔍</div><div><div class="vc-t">SEO-First Content Strategy</div><div class="vc-d">Keyword research, on-page optimisation, meta copy, and internal linking built into every blog article.</div></div></div>
+      <div class="vc"><div class="vc-ico">📧</div><div><div class="vc-t">Email Marketing &amp; Automation</div><div class="vc-d">Welcome sequences, abandoned cart flows, and retention campaigns built on Klaviyo that drive repeat revenue.</div></div></div>
+      <div class="vc"><div class="vc-ico">📊</div><div><div class="vc-t">Data-Driven &amp; Results-Focused</div><div class="vc-d">Google Data Analytics certified — I track blog performance, email open rates, CTR, and conversion metrics.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="eyebrow">What I Offer</div>
+  <h2 class="h2">Eight Services.<br><em>One Focus: Results.</em></h2>
+  <p class="lead">From SEO-optimised blog articles to Klaviyo email automations — full-stack digital marketing support.</p>
+  <div class="services-grid reveal">
+    <div class="sv">
+      <div class="sv-num">01</div><span class="sv-icon">🎬</span>
+      <div class="sv-title">Short-Form Video Editing</div>
+      <div class="sv-desc">Scroll-stopping Reels, TikTok videos, and social media ads — hook in the first 2 seconds, branded captions, music sync, transitions, and colour grading. Built to go viral.</div>
+      <div class="sv-tags"><span class="stag hot">Instagram Reels</span><span class="stag hot">TikTok Ads</span><span class="stag">CapCut</span><span class="stag">Social Ads</span></div>
+    </div>
+    <div class="sv">
+      <div class="sv-num">02</div><span class="sv-icon">📝</span>
+      <div class="sv-title">SEO Content Writing</div>
+      <div class="sv-desc">Engaging, human-written blog articles optimised for search — keyword research, on-page SEO, meta descriptions, headers, and internal links all included.</div>
+      <div class="sv-tags"><span class="stag hot">SEO</span><span class="stag hot">Blog Articles</span><span class="stag">Keyword Research</span><span class="stag">WordPress</span></div>
+    </div>
+    <div class="sv">
+      <div class="sv-num">02</div><span class="sv-icon">📧</span>
+      <div class="sv-title">Email Marketing Copy</div>
+      <div class="sv-desc">Subject lines that get opened, body copy that gets read, and CTAs that get clicked — crafted for campaigns, promotions, newsletters, and drip sequences.</div>
+      <div class="sv-tags"><span class="stag hot">Klaviyo</span><span class="stag hot">Email Copy</span><span class="stag">Subject Lines</span><span class="stag">CTAs</span></div>
+    </div>
+    <div class="sv">
+      <div class="sv-num">09</div><span class="sv-icon">🔄</span>
+      <div class="sv-title">Email Automation &amp; Flows</div>
+      <div class="sv-desc">Welcome sequences, abandoned cart emails, post-purchase flows, and re-engagement campaigns — built and managed end-to-end in Klaviyo.</div>
+      <div class="sv-tags"><span class="stag hot">Klaviyo Flows</span><span class="stag">Automation</span><span class="stag">Welcome Series</span></div>
+    </div>
+    <div class="sv">
+      <div class="sv-num">04</div><span class="sv-icon">🖊️</span>
+      <div class="sv-title">Copywriting &amp; Campaign Copy</div>
+      <div class="sv-desc">Website copy, social ad copy, product descriptions, and launch campaign copy that speaks directly to your audience and drives action.</div>
+      <div class="sv-tags"><span class="stag hot">Conversion Copy</span><span class="stag">Ad Copy</span><span class="stag">Brand Voice</span></div>
+    </div>
+    <div class="sv">
+      <div class="sv-num">05</div><span class="sv-icon">🌐</span>
+      <div class="sv-title">WordPress Publishing</div>
+      <div class="sv-desc">Full blog upload, formatting, image optimisation, internal linking, and publishing on WordPress — so content goes live looking exactly right.</div>
+      <div class="sv-tags"><span class="stag hot">WordPress</span><span class="stag">Formatting</span><span class="stag">Publishing</span></div>
+    </div>
+    <div class="sv">
+      <div class="sv-num">06</div><span class="sv-icon">📢</span>
+      <div class="sv-title">Social Media Management</div>
+      <div class="sv-desc">Strategy, content creation, community management, and paid social advertising across Instagram, Facebook, TikTok, and LinkedIn.</div>
+      <div class="sv-tags"><span class="stag">Content Strategy</span><span class="stag">Meta Ads</span><span class="stag">Community Mgmt</span></div>
+    </div>
+    <div class="sv">
+      <div class="sv-num">07</div><span class="sv-icon">📊</span>
+      <div class="sv-title">Analytics &amp; Reporting</div>
+      <div class="sv-desc">Monthly performance reports on blog traffic, email campaign metrics, and social media KPIs — clear insight with actionable next steps.</div>
+      <div class="sv-tags"><span class="stag">Monthly Reports</span><span class="stag">SEO Tracking</span><span class="stag">Email Metrics</span></div>
+    </div>
+    <div class="sv">
+      <div class="sv-num">08</div><span class="sv-icon">⚙️</span>
+      <div class="sv-title">Admin &amp; Operations Support</div>
+      <div class="sv-desc">Scheduling, invoicing, client communications, process improvement, and operational support — the detail work that keeps agencies running smoothly.</div>
+      <div class="sv-tags"><span class="stag">Admin Support</span><span class="stag">Invoicing</span><span class="stag">Process Improvement</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section id="results" class="dark-section" style="background:var(--black);">
+  <div class="eyebrow">Proof of Impact</div>
+  <h2 class="h2">The Numbers<br><em>Say It Best.</em></h2>
+  <p class="lead">Real metrics from real campaigns — not industry benchmarks.</p>
+  <div class="results-grid reveal">
+    <div class="rc"><div class="rc-num" data-target="312" data-suffix="%">312<span>%</span></div><div class="rc-lbl">Average follower growth across managed accounts within 6 months</div></div>
+    <div class="rc"><div class="rc-num" data-target="8.4" data-suffix="%">8.4<span>%</span></div><div class="rc-lbl">Average email &amp; social engagement rate (industry avg: 1–3%)</div></div>
+    <div class="rc"><div class="rc-num" data-target="3" data-suffix="M+">3M<span>+</span></div><div class="rc-lbl">Total organic reach generated across managed platforms</div></div>
+    <div class="rc"><div class="rc-num" data-target="4.2" data-suffix="x">4.2<span>x</span></div><div class="rc-lbl">Average return on ad spend across Meta Ads campaigns</div></div>
+  </div>
+</section>
+
+<!-- CONTENT WRITING PORTFOLIO -->
+<section id="content-portfolio">
+  <div class="cp-intro">
+    <div class="eyebrow">Writing Samples</div>
+    <h2 class="h2">SEO Content, Email Copy<br>&amp; <em>Copywriting Portfolio</em></h2>
+    <p class="lead">Five samples demonstrating SEO blog writing, email marketing copy, and brand copywriting — human-written, conversion-focused, and ready to rank.</p>
+  </div>
+
+  <div class="content-grid reveal">
+
+    <!-- SAMPLE 1: SEO Blog Article -->
+    <div class="cw-card">
+      <div class="cw-header">
+        <div class="cw-meta">
+          <span class="cw-type type-seo">SEO Blog Article</span>
+          <span class="cw-readtime">⏱ 6 min read</span>
+          <span class="cw-words">1,200+ words</span>
+        </div>
+        <div class="cw-title">5 Instagram Growth Strategies That Actually Work in 2026 (And What to Stop Doing)</div>
+      </div>
+      <p class="cw-excerpt">
+        Most brands approach Instagram growth the wrong way — chasing follower counts instead of building an engaged audience that buys. In 2026, the algorithm rewards content that generates saves, shares, and meaningful comments. Here's exactly what's working now: consistent Reels with strong hooks in the first 2 seconds, carousel posts that teach something valuable, and a content calendar built around your audience's search behaviour rather than what looks good...
+      </p>
+      <div class="cw-keywords">
+        <span class="kw">Instagram growth 2026</span>
+        <span class="kw">how to grow on Instagram</span>
+        <span class="kw">Instagram algorithm</span>
+        <span class="kw">social media strategy Nigeria</span>
+      </div>
+      <div class="cw-full" id="full1">
+        <div class="cw-full-inner">
+          <h3>Introduction</h3>
+          <p>Growing on Instagram in 2026 isn't about posting more — it's about posting smarter. With over 2 billion monthly active users, the platform has never been more competitive. But brands that understand the algorithm, create content with purpose, and engage genuinely are still seeing explosive growth.</p>
+          <p>In this guide, I'll break down the 5 strategies that are driving real follower growth and sales for brands right now — and the outdated tactics you need to drop immediately.</p>
+          <h3>1. Lead Every Reel With a Pattern Interrupt</h3>
+          <p>The first 2 seconds of your Reel determine whether someone keeps watching or scrolls past. Your hook needs to create curiosity, challenge an assumption, or promise a specific result. Instead of "Tips for growing your business," try "I doubled my client's Instagram following in 30 days — here's the exact content calendar I used."</p>
+          <h3>2. Build Content Pillars Around Searchable Topics</h3>
+          <p>Instagram's search function is increasingly SEO-driven. Use keyword-rich captions, alt text, and hashtags that mirror how your target audience searches. Research your niche's top questions on Google and answer them through your content.</p>
+          <h3>3. Use Carousels to Teach, Not Just Tell</h3>
+          <p>Carousels generate 3x more engagement than single-image posts because they encourage swipe-throughs. Structure each carousel like a mini-blog: a compelling cover slide, valuable middle slides, and a strong CTA at the end.</p>
+          <h3>4. Engage With Intention in the First 60 Minutes</h3>
+          <p>The algorithm monitors engagement in the first hour after posting. Reply to every comment, engage with your followers' content, and be active on Stories immediately after publishing a feed post. This signals relevance and pushes your content to more feeds.</p>
+          <h3>5. Collaborate With Micro-Influencers in Your Niche</h3>
+          <p>Micro-influencers (10K–100K followers) consistently outperform celebrities in engagement and conversion rates. A well-targeted partnership with a niche creator can drive more qualified followers than a paid ad campaign at a fraction of the cost.</p>
+          <h3>What to Stop Doing Immediately</h3>
+          <ul>
+            <li>Buying followers — they kill your engagement rate and signal low quality to the algorithm</li>
+            <li>Posting without captions — captions boost watch time and dwell time significantly</li>
+            <li>Ignoring analytics — your best-performing posts tell you exactly what to create next</li>
+          </ul>
+          <h3>Final Thoughts</h3>
+          <p>Instagram growth in 2026 requires strategy, consistency, and genuine community building. Focus on creating content that serves your audience first — the algorithm will do the rest. If you need a social media strategy built specifically for your brand, <a href="#contact" style="color:var(--orange);">get in touch today</a>.</p>
+        </div>
+      </div>
+      <div class="cw-footer">
+        <span class="cw-skill">Tools used: Claude AI (research) · Canva (graphics) · WordPress</span>
+        <button class="toggle-btn" onclick="toggleContent('full1', this)">Read Full Article ↓</button>
+      </div>
+    </div>
+
+    <!-- SAMPLE 2: Welcome Email Sequence -->
+    <div class="cw-card">
+      <div class="cw-header">
+        <div class="cw-meta">
+          <span class="cw-type type-email">Email Sequence</span>
+          <span class="cw-readtime">🔄 3-Part Series</span>
+          <span class="cw-words">Welcome Flow</span>
+        </div>
+        <div class="cw-title">E-Commerce Welcome Email Sequence — 3-Part Onboarding Series</div>
+      </div>
+      <p class="cw-excerpt">
+        A welcome email sequence that introduces new subscribers to the brand, builds trust through storytelling, and makes a compelling first offer — designed to convert a cold subscriber into a first-time buyer within 72 hours. Subject lines, preview text, full body copy, and CTAs included for all three emails.
+      </p>
+      <div class="cw-keywords">
+        <span class="kw">Klaviyo</span>
+        <span class="kw">Welcome series</span>
+        <span class="kw">Email automation</span>
+        <span class="kw">Subscriber onboarding</span>
+      </div>
+      <div class="cw-full" id="full2">
+        <div class="cw-full-inner">
+          <div class="email-block">
+            <div class="email-label">Email 1 — Sent Immediately · "Welcome to the Family"</div>
+            <p><strong>Subject Line:</strong> You're officially in ✨ (Here's what happens next)</p>
+            <p><strong>Preview Text:</strong> Welcome — your first gift is waiting inside.</p>
+            <p>Hi [First Name],</p>
+            <p>Welcome to [Brand Name]. We're genuinely glad you're here.</p>
+            <p>Whether you found us through a recommendation, an ad, or a happy accident — you've just joined a community of [X] people who believe that [Brand Value Statement].</p>
+            <p>Here's a quick look at what you can expect from us: weekly tips on [topic], exclusive behind-the-scenes content, early access to new collections, and special offers just for subscribers.</p>
+            <p>As a thank-you for joining, here's 10% off your first order: <strong>[CODE: WELCOME10]</strong></p>
+            <p>This offer expires in 72 hours — so don't sit on it.</p>
+            <p><strong>[SHOP NOW →]</strong></p>
+            <p>Talk soon,<br>[Brand Name] Team</p>
+          </div>
+          <div class="email-block">
+            <div class="email-label">Email 2 — Sent Day 2 · "Our Story"</div>
+            <p><strong>Subject Line:</strong> Why we started [Brand Name] (the honest version)</p>
+            <p><strong>Preview Text:</strong> It started with a problem no one was solving.</p>
+            <p>Hi [First Name],</p>
+            <p>[Brand Name] didn't start in a boardroom. It started with [Founder's story — a real problem, a real moment of frustration, a gap in the market].</p>
+            <p>We built [product/service] because [specific reason that resonates with the audience's pain point]. We wanted something that [benefit 1], [benefit 2], and [benefit 3] — without [common frustration].</p>
+            <p>Everything we create goes through one filter: would we use this ourselves? If the answer is no, it doesn't make it to you.</p>
+            <p>Your 10% discount code is still active — grab it before it expires tomorrow.</p>
+            <p><strong>[USE MY CODE →]</strong></p>
+          </div>
+          <div class="email-block">
+            <div class="email-label">Email 3 — Sent Day 3 · "Last Chance"</div>
+            <p><strong>Subject Line:</strong> Your 10% discount expires tonight at midnight ⏰</p>
+            <p><strong>Preview Text:</strong> Don't leave your discount on the table.</p>
+            <p>Hi [First Name],</p>
+            <p>Just a quick one — your welcome discount expires tonight.</p>
+            <p>If you haven't used <strong>WELCOME10</strong> yet, here are our most-loved products to help you decide: [Product 1], [Product 2], [Product 3].</p>
+            <p>Still not sure? Here's what customers say: <em>"[Testimonial 1]"</em> — and <em>"[Testimonial 2]"</em></p>
+            <p>After midnight, the code disappears. Don't say we didn't warn you 😊</p>
+            <p><strong>[SHOP BEFORE MIDNIGHT →]</strong></p>
+          </div>
+        </div>
+      </div>
+      <div class="cw-footer">
+        <span class="cw-skill">Tools: Klaviyo · Email Copywriting · A/B Testing</span>
+        <button class="toggle-btn" onclick="toggleContent('full2', this)">Read Full Sequence ↓</button>
+      </div>
+    </div>
+
+    <!-- SAMPLE 3: SEO Article -->
+    <div class="cw-card">
+      <div class="cw-header">
+        <div class="cw-meta">
+          <span class="cw-type type-seo">SEO Blog Article</span>
+          <span class="cw-readtime">⏱ 8 min read</span>
+          <span class="cw-words">1,500+ words</span>
+        </div>
+        <div class="cw-title">How to Build a Social Media Content Calendar That Drives Engagement (Free Template Inside)</div>
+      </div>
+      <p class="cw-excerpt">
+        A content calendar isn't just a posting schedule — it's the strategic backbone of every brand that shows up consistently and grows predictably on social media. Without one, you're reacting to the week instead of directing it. In this guide, we'll walk through exactly how to build a content calendar that maps to your business objectives, covers every content pillar, and keeps your team accountable...
+      </p>
+      <div class="cw-keywords">
+        <span class="kw">social media content calendar</span>
+        <span class="kw">content calendar template</span>
+        <span class="kw">how to plan social media posts</span>
+        <span class="kw">content strategy Nigeria</span>
+      </div>
+      <div class="cw-full" id="full3">
+        <div class="cw-full-inner">
+          <h3>Why Most Content Calendars Fail</h3>
+          <p>Most content calendars are built as spreadsheets that get abandoned by Week 3. Why? Because they're tactical tools with no strategic foundation. Before you plan a single post, you need to know: who you're talking to, what you want them to do, and what content themes will get them there.</p>
+          <h3>Step 1: Define Your Content Pillars</h3>
+          <p>Content pillars are the 3–5 core themes that every piece of content falls under. For a fragrance brand, these might be: Education (how to layer scents), Behind the Scenes (production process), Social Proof (customer testimonials), Entertainment (fun, viral-ready content), and Promotion (product launches and offers).</p>
+          <h3>Step 2: Map Your Posting Frequency to Your Capacity</h3>
+          <p>Consistency beats frequency. Three strong posts a week outperforms seven rushed ones. Plan your calendar around what you can sustain — then build from there.</p>
+          <h3>Step 3: Build 4 Weeks at a Time</h3>
+          <p>Work in monthly sprints. Plan the full month in advance, leaving room for trending moments and reactive content. Include: the platform, content type (Reel, carousel, story, post), topic, hook, CTA, and hashtags.</p>
+          <h3>Step 4: Schedule and Automate</h3>
+          <p>Use scheduling tools like Buffer or Later to queue your content in advance. Batching content creation — writing all captions in one session, filming all Reels in one shoot — saves hours every week.</p>
+          <h3>Step 5: Review and Optimise Monthly</h3>
+          <p>At the end of each month, pull your analytics. Which posts drove the most saves? The most DMs? The most profile visits? The answers tell you exactly what to create more of.</p>
+          <h3>Free Template</h3>
+          <p>Download my 4-week content calendar template to get started immediately. It includes fields for platform, format, content pillar, hook, caption draft, hashtags, posting date, and performance tracking. [See the real example from HayBeeKey Scent in the Case Studies section below.]</p>
+        </div>
+      </div>
+      <div class="cw-footer">
+        <span class="cw-skill">Tools: Claude AI (SEO research) · Canva · WordPress</span>
+        <button class="toggle-btn" onclick="toggleContent('full3', this)">Read Full Article ↓</button>
+      </div>
+    </div>
+
+    <!-- SAMPLE 4: Abandoned Cart Email -->
+    <div class="cw-card">
+      <div class="cw-header">
+        <div class="cw-meta">
+          <span class="cw-type type-email">Email Automation</span>
+          <span class="cw-readtime">🔄 2-Part Flow</span>
+          <span class="cw-words">Abandoned Cart Recovery</span>
+        </div>
+        <div class="cw-title">Abandoned Cart Recovery Email Flow — Persuasion-First Copy That Brings Customers Back</div>
+      </div>
+      <p class="cw-excerpt">
+        Up to 70% of online shopping carts are abandoned before checkout. An abandoned cart email flow is the single highest-converting automation a brand can have — because the customer has already told you they want the product. This 2-part sequence uses curiosity, social proof, and urgency to recover the sale without feeling pushy or transactional...
+      </p>
+      <div class="cw-keywords">
+        <span class="kw">abandoned cart email</span>
+        <span class="kw">Klaviyo abandoned cart</span>
+        <span class="kw">email automation e-commerce</span>
+      </div>
+      <div class="cw-full" id="full4">
+        <div class="cw-full-inner">
+          <div class="email-block">
+            <div class="email-label">Email 1 — Sent 1 Hour After Abandonment · "Did something go wrong?"</div>
+            <p><strong>Subject:</strong> You left something behind 👀</p>
+            <p><strong>Preview Text:</strong> Your [Product Name] is still waiting for you.</p>
+            <p>Hey [First Name],</p>
+            <p>You got close. Real close.</p>
+            <p>Your [Product Name] is still sitting in your cart — but we can't hold it for long. Here's a quick link to pick up right where you left off:</p>
+            <p><strong>[COMPLETE YOUR ORDER →]</strong></p>
+            <p>If something went wrong at checkout — a payment issue, a question about the product, or just cold feet — hit reply and let us know. We'll sort it out.</p>
+            <p>Talk soon,<br>[Brand Name]</p>
+          </div>
+          <div class="email-block">
+            <div class="email-label">Email 2 — Sent 24 Hours Later · "Last chance + social proof"</div>
+            <p><strong>Subject:</strong> "[First Name], 147 people bought this last week..."</p>
+            <p><strong>Preview Text:</strong> Just so you know before it sells out.</p>
+            <p>Hi [First Name],</p>
+            <p>[Product Name] is one of our best-sellers for a reason. Here's what customers are saying:</p>
+            <p><em>"I ordered on a Thursday and it arrived Friday morning. The quality is unreal." — Chidi, Lagos</em></p>
+            <p><em>"Best purchase I've made this year. I've already bought three as gifts." — Amara, Abuja</em></p>
+            <p>We're running low on stock. If you want yours, now is the time.</p>
+            <p><strong>[SECURE MY ORDER →]</strong></p>
+            <p>No pressure — but we'd hate for you to miss out.</p>
+          </div>
+        </div>
+      </div>
+      <div class="cw-footer">
+        <span class="cw-skill">Tools: Klaviyo · Conversion Copywriting · A/B Testing</span>
+        <button class="toggle-btn" onclick="toggleContent('full4', this)">Read Full Flow ↓</button>
+      </div>
+    </div>
+
+    <!-- SAMPLE 5: Brand Copy / Campaign (wide) -->
+    <div class="cw-card wide">
+      <div class="cw-header">
+        <div class="cw-meta">
+          <span class="cw-type type-copy">Brand Copywriting</span>
+          <span class="cw-readtime">📦 Product Launch Copy</span>
+          <span class="cw-words">Multi-Channel Campaign</span>
+        </div>
+        <div class="cw-title">HayBeeKey Scent — New Fragrance Launch · Social Media &amp; Email Campaign Copy Pack</div>
+      </div>
+      <p class="cw-excerpt">
+        A complete multi-channel copy pack for a fragrance brand's new product launch — including Instagram caption variants (Reel, carousel, and engagement post), email launch announcement copy, and a 48-hour flash sale email. Written to reflect the brand's premium positioning and drive both awareness and direct sales in the launch window.
+      </p>
+      <div class="cw-keywords">
+        <span class="kw">fragrance brand copywriting</span>
+        <span class="kw">product launch email</span>
+        <span class="kw">Instagram caption writing</span>
+        <span class="kw">e-commerce launch campaign</span>
+      </div>
+      <div class="cw-full" id="full5">
+        <div class="cw-full-inner" style="columns:2;column-gap:24px;">
+          <div style="break-inside:avoid;">
+            <div class="email-label">Instagram Reel Caption</div>
+            <p>Your signature scent isn't found. It's chosen. 🖤</p>
+            <p>Introducing [Scent Name] — the fragrance that says everything before you say a word. Notes of [top note], [heart note], and [base note]. Built to linger. Made to be remembered.</p>
+            <p>Drop a 🖤 if you want to be first to try it. Link in bio.</p>
+            <p>#HayBeeKeyScent #NewFragrance #SignatureScent #PerfumeNigeria #LagosFragrance</p>
+          </div>
+          <div style="break-inside:avoid;">
+            <div class="email-label">Instagram Carousel Caption</div>
+            <p>The notes behind [Scent Name] 🧪 (swipe to discover)</p>
+            <p>Slide 1: The opening → bold, fresh, impossible to ignore</p>
+            <p>Slide 2: The heart → where the scent becomes yours</p>
+            <p>Slide 3: The dry-down → the one people ask about hours later</p>
+            <p>This is what a signature scent feels like. Available now — link in bio.</p>
+          </div>
+          <div style="break-inside:avoid; margin-top:14px;">
+            <div class="email-label">Launch Email — Subject: "It's finally here."</div>
+            <p><strong>Preview Text:</strong> The fragrance you've been asking about — now available.</p>
+            <p>Hi [First Name],</p>
+            <p>The wait is over.</p>
+            <p>[Scent Name] is live — and if you've been following us for a while, you'll know this one is different. We spent [X] months developing it, testing it, and refining it until it was exactly right.</p>
+            <p>The result? A fragrance that opens bold, settles beautifully, and leaves a trail people notice and remember.</p>
+            <p>For the next 48 hours, subscribers get first access at ₦[price] (₦[original price] after launch).</p>
+            <p><strong>[SHOP [SCENT NAME] NOW →]</strong></p>
+            <p>This offer ends [Date/Time]. After that, it's full price — no exceptions.</p>
+          </div>
+          <div style="break-inside:avoid; margin-top:14px;">
+            <div class="email-label">48-Hour Flash Sale Reminder Email</div>
+            <p><strong>Subject:</strong> ⏰ 6 hours left — [Scent Name] launch price ends tonight</p>
+            <p>Hi [First Name],</p>
+            <p>Tonight at midnight, [Scent Name] goes to full price.</p>
+            <p>We've had [X] orders in the first 42 hours — which tells us you know a good thing when you see it.</p>
+            <p>If you're on the fence: the early feedback has been incredible. People are saying [specific compliment]. We think you'll love it too.</p>
+            <p><strong>[GET IT BEFORE MIDNIGHT →]</strong></p>
+            <p>No coupon needed. The price applies automatically at checkout until 11:59pm tonight.</p>
+          </div>
+        </div>
+      </div>
+      <div class="cw-footer">
+        <span class="cw-skill">Client: HayBeeKey Scent (Algorhythm Agency) · Tools: Klaviyo · Canva · Claude AI</span>
+        <button class="toggle-btn" onclick="toggleContent('full5', this)">Read Full Campaign ↓</button>
+      </div>
+    </div>
+
+  </div><!-- /content-grid -->
+</section>
+
+```
+<!-- VIDEO SECTION HIDDEN — UNCOMMENT WHEN VIDEOS ARE READY
+<!-- VIDEO PORTFOLIO -->
+ <!--
+<section id="video-portfolio" style="background:var(--black);">
+  <div class="eyebrow" style="color:var(--orange);">Video Portfolio</div>
+  <h2 class="h2" style="color:white;">Short-Form Videos That<br><em>Stop the Scroll.</em></h2>
+  <p class="lead" style="color:rgba(255,255,255,0.42);">Instagram Reels, TikTok content, and social media ads — edited to hook, engage, and convert. Add your video files to the <code style="color:var(--orange);">assets/</code> folder to activate each slot.</p>
+
+  <div class="vid-grid reveal" style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px;">
+
+    <div class="vid-card" onclick="playVid('vid1','./assets/video1.mp4')">
+      <div class="vid-thumb" id="vid1-thumb">
+        <video id="vid1" src="./assets/video1.mp4" muted loop playsinline preload="metadata"
+               onerror="document.getElementById('vid1-thumb').classList.add('vid-placeholder');"
+               style="width:100%;height:100%;object-fit:cover;display:block;"></video>
+        <div class="vid-play-btn">▶</div>
+        <div class="vid-label">Reel / TikTok Ad</div>
+      </div>
+      <div class="vid-foot">
+        <div class="vid-title">Brand Reel · Product Showcase</div>
+        <div class="vid-meta">Short-Form · Instagram &amp; TikTok</div>
+      </div>
+    </div>
+
+    <div class="vid-card" onclick="playVid('vid2','./assets/video2.mp4')">
+      <div class="vid-thumb" id="vid2-thumb">
+        <video id="vid2" src="./assets/video2.mp4" muted loop playsinline preload="metadata"
+               onerror="document.getElementById('vid2-thumb').classList.add('vid-placeholder');"
+               style="width:100%;height:100%;object-fit:cover;display:block;"></video>
+        <div class="vid-play-btn">▶</div>
+        <div class="vid-label">Social Ad</div>
+      </div>
+      <div class="vid-foot">
+        <div class="vid-title">Paid Social Ad · Campaign Edit</div>
+        <div class="vid-meta">Conversion-Focused · Meta Ads</div>
+      </div>
+    </div>
+
+    <div class="vid-card" onclick="playVid('vid3','./assets/video3.mp4')">
+      <div class="vid-thumb" id="vid3-thumb">
+        <video id="vid3" src="./assets/video3.mp4" muted loop playsinline preload="metadata"
+               onerror="document.getElementById('vid3-thumb').classList.add('vid-placeholder');"
+               style="width:100%;height:100%;object-fit:cover;display:block;"></video>
+        <div class="vid-play-btn">▶</div>
+        <div class="vid-label">TikTok Video</div>
+      </div>
+      <div class="vid-foot">
+        <div class="vid-title">TikTok Content · Trending Format</div>
+        <div class="vid-meta">Viral-First Editing · TikTok</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Upload instruction banner -->
+  <!-- 
+  <div style="margin-top:28px;padding:20px 24px;background:rgba(255,98,0,0.07);border:1px solid rgba(255,98,0,0.2);border-radius:10px;display:flex;align-items:center;gap:16px;">
+    <span style="font-size:1.6rem;">🎬</span>
+    <div>
+      <div style="font-size:0.82rem;font-weight:700;color:var(--orange);margin-bottom:4px;">Adding Your Videos</div>
+      <div style="font-size:0.78rem;color:rgba(255,255,255,0.45);line-height:1.6;">Save your edited video files as <code style="color:var(--orange);">video1.mp4</code>, <code style="color:var(--orange);">video2.mp4</code>, <code style="color:var(--orange);">video3.mp4</code> inside the <code style="color:var(--orange);">assets/</code> folder. They will auto-play on hover. You can also replace the src with a YouTube or TikTok embed URL.</div>
+    </div>
+  </div>
+</section>
+-->
+<!--
+<style>
+.vid-card { border-radius:12px; overflow:hidden; border:1px solid rgba(255,255,255,0.08); background:#111; transition:all .3s; cursor:pointer; }
+.vid-card:hover { border-color:var(--orange); transform:translateY(-4px); box-shadow:0 16px 40px rgba(0,0,0,0.4); }
+.vid-thumb { position:relative; height:0; padding-bottom:177%; overflow:hidden; background:#1a1a1a; }
+.vid-thumb video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.vid-play-btn { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:52px; height:52px; border-radius:50%; background:rgba(255,98,0,0.85); display:flex; align-items:center; justify-content:center; font-size:1.1rem; color:white; transition:all .25s; z-index:2; }
+.vid-card:hover .vid-play-btn { background:var(--orange); transform:translate(-50%,-50%) scale(1.12); box-shadow:0 0 0 8px rgba(255,98,0,0.2); }
+.vid-label { position:absolute; top:10px; left:10px; background:rgba(0,0,0,0.6); color:white; font-size:0.62rem; font-weight:700; padding:4px 10px; border-radius:50px; letter-spacing:1px; text-transform:uppercase; z-index:2; }
+.vid-thumb.vid-placeholder { background:linear-gradient(135deg,#1a1a1a,#2a2520); }
+.vid-thumb.vid-placeholder::after { content:'Drop video file here'; position:absolute; inset:0; display:flex; align-items:center; justify-content:center; color:rgba(255,98,0,0.5); font-size:0.75rem; font-weight:700; letter-spacing:1px; }
+.vid-foot { padding:14px 16px; }
+.vid-title { font-size:0.86rem; font-weight:700; color:white; }
+.vid-meta { font-size:0.7rem; color:rgba(255,255,255,0.35); margin-top:3px; }
+</style>
+-->
+
+<!-- CASE STUDIES -->
+<section id="cases">
+  <div class="eyebrow">Real Work. Real Results.</div>
+  <h2 class="h2">Strategy Deliverables<br><em>From Active Clients.</em></h2>
+  <p class="lead">Actual deliverables — not mock-ups. Real content calendars and funnels built for paying clients.</p>
+  <div class="cases-grid reveal">
+    <div class="case">
+      <div class="case-img-wrap" onclick="openLightbox('./assets/Content_Calender.png','HayBeeKey Scent — 3-Week Content Calendar')">
+        <img src="./assets/Content_Calender.png" alt="HayBeeKey Scent 3-Week Instagram Content Calendar">
+      </div>
+      <div class="case-body">
+        <div class="case-cat">🗓 Content Strategy · Fragrance Brand</div>
+        <div class="case-title">HayBeeKey Scent — 3-Week Instagram Content Calendar</div>
+        <div class="case-desc">A 21-day Instagram content calendar covering Reels, Carousels, and Engagement Posts with hook lines, CTAs, save prompts, and branded hashtags across three strategic weekly themes. Built to drive consistent growth and engagement.</div>
+        <div class="case-pills">
+          <span class="pill">21 Posts Planned</span>
+          <span class="pill">Reels · Carousel · Post</span>
+          <span class="pill">Hooks + CTAs Included</span>
+          <span class="pill">Hashtag Strategy</span>
+        </div>
+      </div>
+    </div>
+    <div class="case">
+      <div class="case-img-wrap contain" onclick="openLightbox('./assets/Sales_Funnel.png','Social Media Sales Funnel')">
+        <img src="./assets/Sales_Funnel.png" alt="Social Media Sales Funnel">
+      </div>
+      <div class="case-body">
+        <div class="case-cat">📣 Funnel Architecture · Multi-Platform</div>
+        <div class="case-title">Social Media to Purchase — Full Sales Funnel Strategy</div>
+        <div class="case-desc">A full-funnel strategy mapping the customer journey from discovery on Facebook, Instagram, YouTube, and TikTok → landing page → Email and Messenger re-engagement → product page → purchase. Designed to remove friction and drive conversion at every stage.</div>
+        <div class="case-pills">
+          <span class="pill">4 Traffic Channels</span>
+          <span class="pill">Email + Messenger Retargeting</span>
+          <span class="pill">Awareness → Purchase</span>
+          <span class="pill">Full Funnel Mapped</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CANVA DESIGNS -->
+<section id="designs">
+  <div class="designs-header">
+    <div>
+      <div class="eyebrow">Design Portfolio</div>
+      <h2 class="h2">5 Graphic Designs<br><em>From My Portfolio.</em></h2>
+      <p class="lead">Selected from my Canva portfolio — showing range across brand, social, apparel, and identity design.</p>
+    </div>
+    <div class="live-badge"><span class="live-dot"></span>Canva Portfolio · Selected Works</div>
+  </div>
+    <div class="design-grid reveal">
+
+    <div class="dcard" onclick="openLightbox('./assets/mama-js-design.png','Mama J\'s Design')">
+      <div class="dcard-img">
+        <img src="./assets/mama-js-design.png" alt="Mama J's Design">
+      </div>
+      <div class="dcard-overlay-btn">🔍 View</div>
+      <div class="dcard-foot">
+        <div class="dcard-name">Mama J's Design</div>
+        <div class="dcard-type">Graphic Design</div>
+      </div>
+    </div>
+
+    <div class="dcard" onclick="openLightbox('./assets/scent-of-water.png','Scent of Water')">
+      <div class="dcard-img">
+        <img src="./assets/scent-of-water.png" alt="Scent of Water">
+      </div>
+      <div class="dcard-overlay-btn">🔍 View</div>
+      <div class="dcard-foot">
+        <div class="dcard-name">Scent of Water</div>
+        <div class="dcard-type">Brand / Fragrance</div>
+      </div>
+    </div>
+
+    <div class="dcard" onclick="openLightbox('./assets/halleluyah-challenge.png','Halleluyah Challenge')">
+      <div class="dcard-img">
+        <img src="./assets/halleluyah-challenge.png" alt="Halleluyah Challenge">
+      </div>
+      <div class="dcard-overlay-btn">🔍 View</div>
+      <div class="dcard-foot">
+        <div class="dcard-name">Halleluyah Challenge</div>
+        <div class="dcard-type">Church / Event</div>
+      </div>
+    </div>
+
+    <div class="dcard" onclick="openLightbox('./assets/restored-not-refurbished.png','Restored Not Refurbished')">
+      <div class="dcard-img">
+        <img src="./assets/restored-not-refurbished.png" alt="Restored Not Refurbished">
+      </div>
+      <div class="dcard-overlay-btn">🔍 View</div>
+      <div class="dcard-foot">
+        <div class="dcard-name">Restored Not Refurbished</div>
+        <div class="dcard-type">Church / Branding</div>
+      </div>
+    </div>
+
+    <div class="dcard" onclick="openLightbox('./assets/initials-logo.png','Initials Logo Design')">
+      <div class="dcard-img">
+        <img src="./assets/initials-logo.png" alt="Initials Logo Design">
+      </div>
+      <div class="dcard-overlay-btn">🔍 View</div>
+      <div class="dcard-foot">
+        <div class="dcard-name">Initials Logo Design</div>
+        <div class="dcard-type">Logo / Brand Identity</div>
+      </div>
+    </div>
+
+  </div>
+  <p class="dcard-note">💡 Click any image to view it full size. Make sure your image files are in the <code>assets/</code> folder next to the HTML file, using the exact filenames listed on each card.</p>
+</section>
+
+<!-- EMAIL MARKETING -->
+<section id="email-marketing" style="background:var(--black);">
+  <div class="eyebrow" style="color:var(--orange);">Email Marketing</div>
+  <h2 class="h2" style="color:white;">Email Capabilities<br><em>Built to Convert.</em></h2>
+  <p class="lead" style="color:rgba(255,255,255,0.42);">From campaign design to automated flows — full email marketing management across every stage of the customer journey.</p>
+  <div class="em-grid reveal">
+    <div class="em-card">
+      <span class="em-icon">📬</span>
+      <div class="em-title">Campaign Design &amp; Copy</div>
+      <div class="em-desc">End-to-end email campaigns — subject lines, preview text, body copy, and CTAs written to maximise open rates, click-throughs, and conversions.</div>
+      <div class="em-tags"><span class="em-tag">Klaviyo</span><span class="em-tag">Subject Lines</span><span class="em-tag">A/B Testing</span></div>
+    </div>
+    <div class="em-card">
+      <span class="em-icon">🔄</span>
+      <div class="em-title">Automated Email Flows</div>
+      <div class="em-desc">Welcome sequences, abandoned cart flows, post-purchase series, browse abandonment, and win-back campaigns — built, tested, and optimised in Klaviyo.</div>
+      <div class="em-tags"><span class="em-tag">Welcome Flow</span><span class="em-tag">Abandoned Cart</span><span class="em-tag">Retention</span></div>
+    </div>
+    <div class="em-card">
+      <span class="em-icon">👥</span>
+      <div class="em-title">Audience Segmentation</div>
+      <div class="em-desc">Strategic list segmentation by purchase history, engagement level, location, and behaviour — so the right message reaches the right person at the right time.</div>
+      <div class="em-tags"><span class="em-tag">Klaviyo Segments</span><span class="em-tag">Personalisation</span><span class="em-tag">List Hygiene</span></div>
+    </div>
+    <div class="em-card">
+      <span class="em-icon">📊</span>
+      <div class="em-title">Performance Reporting</div>
+      <div class="em-desc">Monthly email performance reports — open rates, click rates, revenue attributed, unsubscribe trends, and clear optimisation recommendations for the next month.</div>
+      <div class="em-tags"><span class="em-tag">Open Rate Tracking</span><span class="em-tag">Revenue Attribution</span></div>
+    </div>
+    <div class="em-card">
+      <span class="em-icon">🏷️</span>
+      <div class="em-title">Promotional Campaign Copy</div>
+      <div class="em-desc">Flash sales, product launches, seasonal promotions, and event announcements — campaign copy written to create urgency and drive immediate action.</div>
+      <div class="em-tags"><span class="em-tag">Launch Emails</span><span class="em-tag">Flash Sales</span><span class="em-tag">Seasonal</span></div>
+    </div>
+    <div class="em-card">
+      <span class="em-icon">⚙️</span>
+      <div class="em-title">Admin &amp; Process Support</div>
+      <div class="em-desc">Scheduling, client invoicing, records management, and operational support — keeping the agency running smoothly while campaigns go live.</div>
+      <div class="em-tags"><span class="em-tag">Scheduling</span><span class="em-tag">Invoicing</span><span class="em-tag">Operations</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section id="tools">
+  <div class="eyebrow">Tech Stack</div>
+  <h2 class="h2">Tools I Use<br><em>Every Single Day.</em></h2>
+  <div class="tools-wrap reveal">
+    <div class="tool"><span class="tool-ico">✂️</span><div class="tool-nm">CapCut</div></div>
+    <div class="tool"><span class="tool-ico">🎬</span><div class="tool-nm">Video Editing</div></div>
+    <div class="tool"><span class="tool-ico">📝</span><div class="tool-nm">WordPress</div></div>
+    <div class="tool"><span class="tool-ico">📧</span><div class="tool-nm">Klaviyo</div></div>
+    <div class="tool"><span class="tool-ico">🤖</span><div class="tool-nm">Claude AI</div></div>
+    <div class="tool"><span class="tool-ico">💬</span><div class="tool-nm">ChatGPT</div></div>
+    <div class="tool"><span class="tool-ico">🔍</span><div class="tool-nm">SEO Tools</div></div>
+    <div class="tool"><span class="tool-ico">🎨</span><div class="tool-nm">Canva Pro</div></div>
+    <div class="tool"><span class="tool-ico">📱</span><div class="tool-nm">Meta Business</div></div>
+    <div class="tool"><span class="tool-ico">📊</span><div class="tool-nm">Google Analytics</div></div>
+    <div class="tool"><span class="tool-ico">📅</span><div class="tool-nm">Hootsuite</div></div>
+    <div class="tool"><span class="tool-ico">📌</span><div class="tool-nm">Buffer / Later</div></div>
+    <div class="tool"><span class="tool-ico">✍️</span><div class="tool-nm">Notion</div></div>
+    <div class="tool"><span class="tool-ico">📋</span><div class="tool-nm">Asana</div></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="eyebrow">Client Feedback</div>
+  <h2 class="h2">Don't Take<br><em>My Word for It.</em></h2>
+  <div class="tgrid">
+    <div class="tc reveal">
+      <div class="tc-q">"</div>
+      <p class="tc-text">Korede completely transformed how our brand shows up online. Our Instagram went from 800 to over 4,500 followers in 5 months — with real, engaged people. The strategy was clear, the content was consistent, and the results spoke for themselves.</p>
+      <div class="tc-author"><div class="ta">AM</div><div><div class="ta-name">Adaeze M.</div><div class="ta-role">Founder · Fragrance Brand · Lagos</div></div></div>
+    </div>
+    <div class="tc reveal d2">
+      <div class="tc-q">"</div>
+      <p class="tc-text">The content calendar and email sequences KoreJosh built for our project were exceptional — structured, strategic, and they directly led to sales. He understands how to connect the right message to the right audience at the right time.</p>
+      <div class="tc-author"><div class="ta">TK</div><div><div class="ta-name">Tobi K.</div><div class="ta-role">Marketing Lead · Real Estate Developer · Lekki</div></div></div>
+    </div>
+    <div class="tc reveal d3">
+      <div class="tc-q">"</div>
+      <p class="tc-text">Professional, data-driven, and genuinely creative. Korede managed our LinkedIn, Instagram, and email campaigns simultaneously — maintained our brand voice perfectly and always delivered reports we could act on immediately.</p>
+      <div class="tc-author"><div class="ta">FO</div><div><div class="ta-name">Funmi O.</div><div class="ta-role">CEO · Professional Services Firm · Lagos</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="background:var(--black);">
+  <div class="eyebrow" style="color:var(--orange);">Get in Touch</div>
+  <h2 class="h2" style="color:white;">Ready to Work<br><em>Together?</em></h2>
+  <p class="lead" style="color:rgba(255,255,255,0.42);">Whether you need SEO blog articles, email campaigns, or full social media management — let's talk about what you need.</p>
+  <div class="contact-wrap">
+    <form class="form reveal" onsubmit="handleForm(event)">
+      <div class="row2">
+        <div class="fg"><label>Full Name</label><input type="text" placeholder="Your name" required></div>
+        <div class="fg"><label>Email Address</label><input type="email" placeholder="you@company.com" required></div>
+      </div>
+      <div class="fg"><label>Company / Brand</label><input type="text" placeholder="Your company or brand name"></div>
+      <div class="fg">
+        <label>Service Needed</label>
+        <select>
+          <option value="">Select a service…</option>
+          <option>Short-Form Video Editing (Reels / TikTok)</option>
+          <option>Social Media Ad Video</option>
+          <option>SEO Blog Writing</option>
+          <option>Email Marketing Copy</option>
+          <option>Klaviyo Automation Setup</option>
+          <option>Copywriting / Campaign Copy</option>
+          <option>Social Media Management</option>
+          <option>Full Digital Marketing Package</option>
+        </select>
+      </div>
+      <div class="fg"><label>Tell Me What You Need</label><textarea placeholder="e.g. We need 4 SEO blog articles per month and a welcome email sequence set up in Klaviyo..."></textarea></div>
+      <button type="submit" class="send">Send Message →</button>
+    </form>
+    <div class="cinfo reveal d2">
+      <div class="ci"><div class="ci-ico">✉️</div><div><div class="ci-l">Email</div><div class="ci-v">joshuakorede0@gmail.com</div></div></div>
+      <div class="ci"><div class="ci-ico">📞</div><div><div class="ci-l">Phone / WhatsApp</div><div class="ci-v">+234 813 090 8194</div></div></div>
+      <div class="ci"><div class="ci-ico">📍</div><div><div class="ci-l">Location</div><div class="ci-v">Lagos, Nigeria · Remote-Ready</div></div></div>
+      <div style="margin-top:6px;">
+        <div style="font-size:.63rem;color:rgba(255,255,255,.28);text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;">Connect</div>
+        <div class="slinks">
+          <a href="https://ng.linkedin.com/in/korede-joshua" target="_blank" class="sl">LinkedIn</a>
+          <a href="https://www.facebook.com/korejosh/" target="_blank" class="sl">Facebook</a>
+        </div>
+      </div>
+      <div class="avail-note">
+        <strong>Available within 24 hours.</strong> For urgent briefs or roles, WhatsApp is fastest. I'm currently open to remote freelance and part-time digital marketing opportunities.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="flogo">KoreJosh<em>.</em></div>
+  <div>© 2026 Korede Joshua · SEO Writer · Email Marketer · Social Media Manager · Algorhythm Agency · Lagos</div>
+  <div>Write. Edit. Rank. Convert.</div>
+</footer>
+
+<script>
+  const ham = document.getElementById('ham');
+  const mob = document.getElementById('mob');
+  ham.addEventListener('click', () => mob.classList.toggle('open'));
+  function closeMob() { mob.classList.remove('open'); }
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.07 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  function toggleContent(id, btn) {
+    const el = document.getElementById(id);
+    const isOpen = el.classList.toggle('open');
+    btn.textContent = isOpen ? 'Collapse ↑' : btn.textContent.includes('Article') ? 'Read Full Article ↓' : btn.textContent.includes('Sequence') ? 'Read Full Sequence ↓' : btn.textContent.includes('Flow') ? 'Read Full Flow ↓' : 'Read Full Campaign ↓';
+    if (isOpen) el.scrollIntoView({ behavior:'smooth', block:'nearest' });
+  }
+
+
+  // ── VIDEO HOVER PLAY ─────────────────────────────
+  document.querySelectorAll('.vid-card').forEach(card => {
+    const video = card.querySelector('video');
+    if (!video) return;
+    card.addEventListener('mouseenter', () => { video.play().catch(()=>{}); });
+    card.addEventListener('mouseleave', () => { video.pause(); video.currentTime = 0; });
+  });
+  function playVid(id, src) {
+    const video = document.getElementById(id);
+    if (video && video.src && !video.error) {
+      if (video.paused) { video.play(); }
+      else { video.pause(); }
+    }
+  }
+
+  function handleForm(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('.send');
+    btn.textContent = "✓ Sent — I'll respond within 24 hours";
+    btn.style.background = '#1a1a1a';
+    setTimeout(() => { btn.textContent = 'Send Message →'; btn.style.background = ''; }, 4000);
+  }
+</script>
+
+<!-- LIGHTBOX MODAL -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+  <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+  <img id="lightbox-img" src="" alt="">
+  <div class="lightbox-caption" id="lightbox-caption"></div>
+</div>
+
+<script>
+  // ── LIGHTBOX ──────────────────────────────────────
+  function openLightbox(src, caption) {
+    const lb = document.getElementById('lightbox');
+    document.getElementById('lightbox-img').src = src;
+    document.getElementById('lightbox-caption').textContent = caption;
+    lb.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox(e) {
+    if (!e || e.target.id === 'lightbox' || e.target.classList.contains('lightbox-close')) {
+      document.getElementById('lightbox').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+  }
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox({target:{id:'lightbox'}}); });
+
+  // ── ANIMATED COUNTERS ──────────────────────────────
+  function animateCounter(el, target, suffix, duration) {
+    const start = performance.now();
+    const isDecimal = target % 1 !== 0;
+    const update = (now) => {
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const val = isDecimal ? (eased * target).toFixed(1) : Math.round(eased * target);
+      el.innerHTML = val + '<span>' + suffix + '</span>';
+      if (progress < 1) requestAnimationFrame(update);
+    };
+    requestAnimationFrame(update);
+  }
+
+  const counterObserver = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting && !e.target.dataset.counted) {
+        e.target.dataset.counted = '1';
+        const raw = e.target.dataset.target;
+        const suffix = e.target.dataset.suffix || '';
+        const isDecimal = raw.includes('.');
+        animateCounter(e.target, parseFloat(raw), suffix, 1800);
+      }
+    });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('[data-target]').forEach(el => counterObserver.observe(el));
+</script>
+
+</body>
+</html>
